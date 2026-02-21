@@ -1,0 +1,428 @@
+{
+  "111bbfe6fd211734": {
+    "d": {
+      "b": {
+        "many": {
+          "c": [
+            {
+              "i": 3,
+              "k": "_gt_n_3",
+              "v": "n"
+            },
+            " clases encontradas"
+          ],
+          "i": 2,
+          "t": "C2"
+        },
+        "other": {
+          "c": [
+            {
+              "i": 3,
+              "k": "_gt_n_3",
+              "v": "n"
+            },
+            " clases encontradas"
+          ],
+          "i": 2,
+          "t": "C2"
+        },
+        "plural": {
+          "c": [
+            {
+              "i": 3,
+              "k": "_gt_n_3",
+              "v": "n"
+            },
+            " clases encontradas"
+          ],
+          "i": 2,
+          "t": "C2"
+        },
+        "singular": {
+          "c": [
+            {
+              "i": 3,
+              "k": "_gt_n_3",
+              "v": "n"
+            },
+            " clase encontrada"
+          ],
+          "i": 2,
+          "t": "C2"
+        }
+      },
+      "t": "p"
+    },
+    "i": 1,
+    "t": "Plural"
+  },
+  "14373d020a06e00d": [
+    {
+      "c": "Nuestros Instructores",
+      "i": 1,
+      "t": "h1"
+    },
+    {
+      "c": "Conoce a los profesores experimentados que guían tu práctica.",
+      "i": 2,
+      "t": "p"
+    }
+  ],
+  "14a7cfbe37cb02ec": "Serenity Yoga Studio | General Translation",
+  "1d086874e8c7685a": [
+    {
+      "c": "Función",
+      "i": 1,
+      "t": "th"
+    },
+    {
+      "c": "Puntual",
+      "i": 2,
+      "t": "th"
+    },
+    {
+      "c": "Mensual",
+      "i": 3,
+      "t": "th"
+    },
+    {
+      "c": "Anual",
+      "i": 4,
+      "t": "th"
+    }
+  ],
+  "201ae7f9f9c94f97": {
+    "c": "Comparar planes",
+    "i": 1,
+    "t": "h2"
+  },
+  "258fc7f6af8edf87": "Ver horario de clases",
+  "2f3f300a16007bd8": "Programar",
+  "377bb32c24b2c3b8": [
+    {
+      "c": "¿Listo para Comenzar tu Práctica?",
+      "i": 1,
+      "t": "h2"
+    },
+    {
+      "c": "Únete a nuestra comunidad de practicantes y descubre el poder transformador del yoga.",
+      "i": 2,
+      "t": "p"
+    }
+  ],
+  "3af2970831afc154": [
+    {
+      "c": "Encuentra tu equilibrio, encuentra tu fuerza",
+      "i": 1,
+      "t": "h1"
+    },
+    {
+      "c": "Bienvenido a Serenity Yoga Studio. Ofrecemos una variedad de clases de yoga para todos los niveles, guiadas por instructores experimentados en un ambiente tranquilo y acogedor.",
+      "i": 2,
+      "t": "p"
+    }
+  ],
+  "41a80baaf83baa21": "Instructores",
+  "54fab0467bf67c41": "Un sitio web multilingüe de un estudio de yoga que muestra la internacionalización con General Translation. Explora las clases, conoce a los instructores y descubre las opciones de membresía.",
+  "596388d311cfc2a2": {
+    "c": "Anual",
+    "i": 1,
+    "t": "span"
+  },
+  "5ae650ff9fbc3b42": {
+    "c": "Mensual",
+    "i": 1,
+    "t": "span"
+  },
+  "63ec1478086d5484": "Comenzar",
+  "64984fd44a13e0b4": " / clase",
+  "68bfc0573e0cce5c": "Sin clases",
+  "6dfae01747bb7819": {
+    "c": [
+      {
+        "c": [
+          "Duración: ",
+          {
+            "i": 3,
+            "k": "_gt_n_3",
+            "v": "n"
+          },
+          " min"
+        ],
+        "i": 2,
+        "t": "div"
+      },
+      {
+        "c": [
+          "Capacidad: ",
+          {
+            "i": 5,
+            "k": "_gt_n_5",
+            "v": "n"
+          },
+          " estudiantes"
+        ],
+        "i": 4,
+        "t": "div"
+      },
+      {
+        "c": {
+          "d": {
+            "b": {
+              "many": {
+                "c": [
+                  {
+                    "i": 9,
+                    "k": "_gt_n_9",
+                    "v": "n"
+                  },
+                  " de plazas disponibles"
+                ],
+                "i": 8,
+                "t": "C8"
+              },
+              "other": {
+                "c": [
+                  {
+                    "i": 9,
+                    "k": "_gt_n_9",
+                    "v": "n"
+                  },
+                  " de plazas disponibles"
+                ],
+                "i": 8,
+                "t": "C8"
+              },
+              "plural": {
+                "c": [
+                  {
+                    "i": 9,
+                    "k": "_gt_n_9",
+                    "v": "n"
+                  },
+                  " de plazas disponibles"
+                ],
+                "i": 8,
+                "t": "C8"
+              },
+              "singular": {
+                "c": [
+                  {
+                    "i": 9,
+                    "k": "_gt_n_9",
+                    "v": "n"
+                  },
+                  " lugar disponible"
+                ],
+                "i": 8,
+                "t": "C8"
+              }
+            },
+            "t": "p"
+          },
+          "i": 7,
+          "t": "Plural"
+        },
+        "i": 6,
+        "t": "div"
+      }
+    ],
+    "i": 1,
+    "t": "div"
+  },
+  "740307a25ce98db4": "Semana Anterior",
+  "79ed9b4c7bf98368": "Volver al Horario",
+  "8d088a9a26ac644e": "Precios",
+  "8f9913fd1ae80093": "Ver horario",
+  "a013c005483cdd19": {
+    "d": {
+      "pl": "Search by name, specialty, or certification..."
+    },
+    "i": 1,
+    "t": "input"
+  },
+  "a284cf98a771c8e3": "Ver todos los instructores",
+  "aa6fa5e045203498": {
+    "c": [
+      {
+        "c": "Todos los niveles",
+        "i": 2,
+        "t": "option"
+      },
+      {
+        "c": "Principiante",
+        "i": 3,
+        "t": "option"
+      },
+      {
+        "c": "Intermedio",
+        "i": 4,
+        "t": "option"
+      },
+      {
+        "c": "Avanzado",
+        "i": 5,
+        "t": "option"
+      }
+    ],
+    "i": 1,
+    "t": "select"
+  },
+  "ac3e863a2b04a777": [
+    {
+      "c": "Planes de membresía",
+      "i": 1,
+      "t": "h1"
+    },
+    {
+      "c": "Elige el plan que se adapte a tu práctica. Sin compromisos a largo plazo.",
+      "i": 2,
+      "t": "p"
+    }
+  ],
+  "ad4927cd319238d1": {
+    "c": "Clases destacadas",
+    "i": 1,
+    "t": "h2"
+  },
+  "b539fac6a8594d80": {
+    "c": "Esta es una aplicación de ejemplo creada con General Translation para demostrar la internacionalización. No es un estudio ni servicio de yoga real.",
+    "i": 1,
+    "t": "div"
+  },
+  "b733a133c04973da": {
+    "c": "Desarrollado con General Translation para Next.js",
+    "i": 1,
+    "t": "p"
+  },
+  "b97f0357ffdad63a": "Serenity Yoga",
+  "c48888434fdb2db7": {
+    "c": [
+      {
+        "c": "Todos los estilos",
+        "i": 2,
+        "t": "option"
+      },
+      {
+        "c": "Vinyasa",
+        "i": 3,
+        "t": "option"
+      },
+      {
+        "c": "Hatha",
+        "i": 4,
+        "t": "option"
+      },
+      {
+        "c": "Yin",
+        "i": 5,
+        "t": "option"
+      },
+      {
+        "c": "Hot",
+        "i": 6,
+        "t": "option"
+      },
+      {
+        "c": "Restorative",
+        "i": 7,
+        "t": "option"
+      }
+    ],
+    "i": 1,
+    "t": "select"
+  },
+  "c816602e25904f00": [
+    {
+      "c": "Horario de clases",
+      "i": 1,
+      "t": "h1"
+    },
+    {
+      "c": "Explora nuestras clases semanales y encuentra la práctica perfecta para ti.",
+      "i": 2,
+      "t": "p"
+    }
+  ],
+  "d16f2997d9750263": "La próxima semana",
+  "d8a1c994a522f8bf": "Más Popular",
+  "f684499710e7ed63": "Ver precios",
+  "fdbf1da2939f1895": {
+    "c": [
+      {
+        "c": "Traducción General",
+        "i": 2,
+        "t": "a"
+      },
+      {
+        "c": "Yoga Alliance",
+        "i": 3,
+        "t": "a"
+      },
+      {
+        "c": "Yoga Journal",
+        "i": 4,
+        "t": "a"
+      }
+    ],
+    "i": 1,
+    "t": "div"
+  },
+  "fe71cfa082255205": {
+    "d": {
+      "b": {
+        "many": {
+          "c": [
+            {
+              "i": 3,
+              "k": "_gt_n_3",
+              "v": "n"
+            },
+            " instructores encontrados"
+          ],
+          "i": 2,
+          "t": "C2"
+        },
+        "other": {
+          "c": [
+            {
+              "i": 3,
+              "k": "_gt_n_3",
+              "v": "n"
+            },
+            " instructores encontrados"
+          ],
+          "i": 2,
+          "t": "C2"
+        },
+        "plural": {
+          "c": [
+            {
+              "i": 3,
+              "k": "_gt_n_3",
+              "v": "n"
+            },
+            " instructores encontrados"
+          ],
+          "i": 2,
+          "t": "C2"
+        },
+        "singular": {
+          "c": [
+            {
+              "i": 3,
+              "k": "_gt_n_3",
+              "v": "n"
+            },
+            " instructor encontrado"
+          ],
+          "i": 2,
+          "t": "C2"
+        }
+      },
+      "t": "p"
+    },
+    "i": 1,
+    "t": "Plural"
+  }
+}
